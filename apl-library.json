@@ -1,0 +1,20 @@
+{
+  "name": "qt_material",
+  "package": "qt-material",
+  "version": "1.0.0",
+  "title": "مكتبة qt_material — مكتبة qt_material للغة APL للغة APL",
+  "description": "مكتبة qt_material للغة APL. كلمات عربية للغة APL تلف حزمة qt_material.",
+  "entry": "qt_material_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "qt-material"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "qt_material"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-qt_material"
+}
